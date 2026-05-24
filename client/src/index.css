@@ -1,0 +1,22 @@
+@import "tailwindcss";
+@variant dark (&:where(.dark, .dark *));
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: #f9fafb;
+}
+
+.dark body {
+  background: #030712;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
